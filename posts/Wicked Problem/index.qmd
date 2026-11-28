@@ -10,7 +10,7 @@ categories:
 filters:
   - social-share
 share:
-  permalink: "https://natehousley.com/posts/Wicked%20Problem/"
+  permalink: "https://natehousley.com/posts/Wicked Problem/"
   description: "Water as a wicked problem"
   twitter: true
   facebook: true
