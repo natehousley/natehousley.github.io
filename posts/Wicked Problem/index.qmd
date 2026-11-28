@@ -7,6 +7,20 @@ draft: false
 categories:
   - water
   - political economy
+filters:
+  - social-share
+share:
+  permalink: "https://natehousley.com/posts/Wicked%20Problem/"
+  description: "Water as a wicked problem"
+  twitter: true
+  facebook: true
+  reddit: true
+  stumble: false
+  tumblr: false
+  linkedin: false
+  email: true
+  mastodon: true
+  bsky: true
 ---
 
 People frequently say that in the US West, water flows uphill toward money. It's not true, but if it was, the problem would be simpler to solve. It wouldn't necessarily be *easy*, because people with money have social and political power. But if wealthy capitalists and the state had consolidated control over water across the region, as Donald Worster describes in *Rivers of Empire,* the solution would be straightforward. Worster's book certainly describes some important circumstances, but the West is a vast and complex region. The water "problem" is really a set of problems, some of which exist in parallel in different watersheds and some of which compound the difficulties on a regional scale. 
