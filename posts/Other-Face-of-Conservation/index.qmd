@@ -19,6 +19,20 @@ format:
     toc-expand: true
     anchor-sections: true
     smooth-scroll: true
+filters:
+  - social-share
+share:
+  permalink: "https://natehousley.com/posts/Other-Face-of-Conservation/"
+  description: "Toward a better understanding of water in the West"
+  twitter: true
+  facebook: true
+  reddit: true
+  stumble: false
+  tumblr: false
+  linkedin: false
+  email: true
+  mastodon: true
+  bsky: true
 ---
 
 > Agriculture is a rational means/end calculus that is geared to vouchsafing its own reproduction, generating capital that projects into a future where it repeats itself… Agriculture supports a larger population than non-sedentary modes of production… The inequities, contradictions and pogroms of metropolitan society ensure a recurrent supply of fresh immigrants – especially… from among the landless. In this way, individual motivations dovetail with the global market’s imperative for expansion. Through its ceaseless expansion, agriculture (including, for this purpose, commercial pastoralism) progressively eats into Indigenous territory, a primitive accumulation that turns native flora and fauna into a dwindling resource and curtails the reproduction of Indigenous modes of production.
